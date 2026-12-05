@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gezge Studio — Independent Android application development.">
+    <meta name="theme-color" content="#0b1120">
+    <title>Gezge Studio | Official Website</title>
+
+    <style>
+        :root {
+            --bg: #0b1120;
+            --card: #151f32;
+            --accent: #38bdf8;
+            --text: #f1f5f9;
+            --muted: #94a3b8;
+            --border: #263449;
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 20px 6%;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .brand {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--text);
+        }
+
+        .brand span {
+            color: var(--accent);
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        nav a {
+            color: var(--muted);
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        .hero {
+            padding: 110px 20px;
+            text-align: center;
+            background: radial-gradient(
+                ellipse at top,
+                #163253 0%,
+                #0b1120 70%
+            );
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 8vw, 82px);
+            letter-spacing: -2px;
+            margin: 0;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: 19px;
+            color: var(--muted);
+            max-width: 650px;
+            margin: 20px auto 35px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 26px;
+            border-radius: 8px;
+            background: var(--accent);
+            color: #0b1120;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .button:hover {
+            background: #7dd3fc;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 24px;
+        }
+
+        section {
+            padding: 55px 0;
+        }
+
+        h2 {
+            font-size: 30px;
+            margin-top: 0;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(250px, 1fr));
+            gap: 24px;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 30px;
+        }
+
+        .card h3 {
+            margin-top: 15px;
+            font-size: 24px;
+        }
+
+        .card p {
+            color: var(--muted);
+        }
+
+        .app-icon {
+            width: 70px;
+            height: 70px;
+            display: grid;
+            place-items: center;
+            border-radius: 16px;
+            background: linear-gradient(
+                135deg, #0284c7, #2563eb
+            );
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .status {
+            display: inline-block;
+            font-size: 12px;
+            padding: 5px 12px;
+            border-radius: 20px;
+            background: #263449;
+            color: #bae6fd;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 30px 20px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero {
+                padding: 70px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">Gezge<span> Studio</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#apps">Our Apps</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#support">Support</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Gezge<span> Studio</span></h1>
+
+    <p>
+        Independent software development focused on
+        modern, intuitive and reliable Android applications.
+    </p>
+
+    <a class="button" href="#apps">Explore Our Apps</a>
+</div>
+
+<main>
+
+    <section id="apps">
+        <h2>Our Applications</h2>
+
+        <div class="cards">
+
+            <article class="card">
+                <div class="app-icon">IPTV</div>
+
+                <h3>Gezge IPTV Player</h3>
+
+                <span class="status">In Development</span>
+
+                <p>
+                    A modern IPTV media player designed
+                    for a convenient viewing experience
+                    on Android devices.
+                </p>
+
+                <p>
+                    The application is currently under
+                    development and is not yet available
+                    for public download.
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="app-icon">GS</div>
+
+                <h3>Future Applications</h3>
+
+                <span class="status">Coming Soon</span>
+
+                <p>
+                    Discover new applications and projects
+                    from Gezge Studio as they become available.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="privacy">
+        <h2>Privacy &amp; Legal</h2>
+
+        <div class="card">
+            <p>
+                Application-specific privacy policies
+                and terms of service will be published
+                here before the respective applications
+                become publicly available.
+            </p>
+
+            <p>
+                For privacy-related questions, contact
+                <a href="mailto:gezge.dev@gmail.com">
+                    gezge.dev@gmail.com
+                </a>.
+            </p>
+        </div>
+    </section>
+
+    <section id="support">
+        <h2>Support &amp; Contact</h2>
+
+        <div class="card">
+            <h3>Contact Gezge Studio</h3>
+
+            <p>
+                For technical support, feedback, bug
+                reports or general inquiries, contact
+                us by email.
+            </p>
+
+            <a class="button"
+               href="mailto:gezge.dev@gmail.com">
+                Contact Support
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>
+        &copy; <span id="year">2026</span>
+        Gezge Studio. All rights reserved.
+    </p>
+    <p>Independent Software Development</p>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
