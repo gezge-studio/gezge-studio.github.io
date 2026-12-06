@@ -1,27 +1,48 @@
-#EXTM3U
+#EXTM3U x-tvg-url="https://gezge-studio.github.io/gezge-iptv-player/gezge-demo-epg.xml"
 
-#EXTINF:-1 tvg-id="demo.animation" tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.jpg" group-title="Demo Channels",Animation HD
+#EXTINF:-1 tvg-id="demo.animation" tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.jpg" group-title="Demo TV",Animation HD
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 
-#EXTINF:-1 tvg-id="demo.cinema" tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/sintel.jpg" group-title="Demo Channels",Cinema HD
+#EXTINF:-1 tvg-id="demo.fantasy" tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/sintel.jpg" group-title="Demo TV",Fantasy HD
 https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.jpg" group-title="Movies",Big Buck Bunny (2008)
-https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.mp4
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/sintel.jpg" group-title="Movies",Sintel (2010)
-https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/sintel.mp4
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/tears_of_steel.png" group-title="Movies",Tears of Steel (2012)
+#EXTINF:-1 tvg-id="demo.scifi" tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/tears_of_steel.png" group-title="Demo TV",Science Fiction Demo
 https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/tears_of_steel.mp4
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/elephants_dream.jpg" group-title="Movies",Elephants Dream (2006)
+#EXTINF:-1 tvg-id="demo.art" tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/elephants_dream.jpg" group-title="Demo TV",Digital Art Demo
 https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/elephants_dream.mp4
 
-# Credits:
-# Big Buck Bunny - Blender Foundation - CC BY 3.0
-# Sintel - Blender Foundation - CC BY 3.0
-# Tears of Steel - Blender Foundation - CC BY 3.0
-# Elephants Dream - Orange Open Movie Team / Blender Foundation - CC BY 2.5
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.jpg" group-title="Movies" year="2008" genre="Animation, Comedy" duration="596" description="A gentle rabbit confronts three mischievous woodland animals.",Big Buck Bunny (2008)
+https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.mp4
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/sintel.jpg" group-title="Movies" year="2010" genre="Animation, Fantasy" duration="888" description="A young traveler embarks on a dangerous journey to find a missing dragon.",Sintel (2010)
+https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/sintel.mp4
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/tears_of_steel.png" group-title="Movies" year="2012" genre="Science Fiction" duration="734" description="Scientists and warriors unite to confront a robotic threat.",Tears of Steel (2012)
+https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/tears_of_steel.mp4
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/elephants_dream.jpg" group-title="Movies" year="2006" genre="Animation, Fantasy" duration="653" description="Two characters explore a mysterious mechanical world.",Elephants Dream (2006)
+https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/elephants_dream.mp4
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/elephants_dream.jpg" group-title="Series",Open Movie Collection S01E01 - Elephants Dream
+https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/elephants_dream.mp4
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.jpg" group-title="Series",Open Movie Collection S01E02 - Big Buck Bunny
+https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.mp4
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/sintel.jpg" group-title="Series",Open Movie Collection S02E01 - Sintel
+https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/sintel.mp4
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/tears_of_steel.png" group-title="Series",Open Movie Collection S02E02 - Tears of Steel
+https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/tears_of_steel.mp4
+
+# Credits and licenses:
+# Big Buck Bunny (2008) - Blender Foundation - CC BY 3.0
+# Sintel (2010) - Blender Foundation - CC BY 3.0
+# Tears of Steel (2012) - Blender Foundation - CC BY 3.0
+# Elephants Dream (2006) - Orange Open Movie Team - CC BY 2.5
 # https://studio.blender.org/films/
-# https://github.com/andreasbotsikas/DemoVideos
+# https://creativecommons.org/licenses/by/3.0/
+# https://creativecommons.org/licenses/by/2.5/
+# Open Movie Collection is a demonstration grouping of independent films.
+# Demo TV entries are sample streams, not actual live television services.
