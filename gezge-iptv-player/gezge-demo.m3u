@@ -1,16 +1,27 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="demo1" group-title="Demo Channels",Big Buck Bunny HD
+#EXTINF:-1 tvg-id="demo.animation" group-title="Demo Channels",Animation HD
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 
-#EXTINF:-1 tvg-id="demo2" group-title="Demo Channels",Big Buck Bunny - HD Test
-https://test-streams.mux.dev/x36xhzz/url_6/193039199_mp4_h264_aac_hq_7.m3u8
-
-#EXTINF:-1 tvg-id="demo3" group-title="Demo Channels",Sintel - Demo Stream
+#EXTINF:-1 tvg-id="demo.cinema" group-title="Demo Channels",Cinema HD
 https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
 
-# Credits: Blender Foundation
-# Big Buck Bunny (2008) - CC BY 3.0
-# Sintel (2010) - CC BY 3.0
-# https://studio.blender.org/films/
-# https://creativecommons.org/licenses/by/3.0/
+#EXTINF:-1 group-title="Movies",Big Buck Bunny (2008)
+https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+
+#EXTINF:-1 group-title="Movies",Sintel (2010)
+https://storage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+
+#EXTINF:-1 group-title="Movies",Tears of Steel (2012)
+https://storage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
+
+#EXTINF:-1 group-title="Movies",Elephants Dream (2006)
+https://storage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
+
+# Open movie credits:
+# Big Buck Bunny - (c) 2008 Blender Foundation
+# Sintel - (c) Blender Foundation
+# Tears of Steel - (c) Blender Foundation
+# Elephants Dream - (c) 2006 Blender Foundation
+# Source: https://studio.blender.org/films/
+# Licenses: https://studio.blender.org/remixing/
