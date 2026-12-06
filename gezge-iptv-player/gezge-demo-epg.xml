@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="Gezge Studio Demo">
+
+  <channel id="demo.animation">
+    <display-name>Animation HD</display-name>
+  </channel>
+
+  <channel id="demo.fantasy">
+    <display-name>Fantasy HD</display-name>
+  </channel>
+
+  <channel id="demo.scifi">
+    <display-name>Science Fiction Demo</display-name>
+  </channel>
+
+  <channel id="demo.art">
+    <display-name>Digital Art Demo</display-name>
+  </channel>
+
+  <programme start="20261206000000 +0100"
+             stop="20261207000000 +0100"
+             channel="demo.animation">
+    <title lang="en">Big Buck Bunny</title>
+    <desc lang="en">Animation playback demonstration.</desc>
+    <category lang="en">Animation</category>
+  </programme>
+
+  <programme start="20261206000000 +0100"
+             stop="20261207000000 +0100"
+             channel="demo.fantasy">
+    <title lang="en">Sintel</title>
+    <desc lang="en">Fantasy movie playback demonstration.</desc>
+    <category lang="en">Fantasy</category>
+  </programme>
+
+  <programme start="20261206000000 +0100"
+             stop="20261207000000 +0100"
+             channel="demo.scifi">
+    <title lang="en">Tears of Steel</title>
+    <desc lang="en">Science fiction playback demonstration.</desc>
+    <category lang="en">Science Fiction</category>
+  </programme>
+
+  <programme start="20261206000000 +0100"
+             stop="20261207000000 +0100"
+             channel="demo.art">
+    <title lang="en">Elephants Dream</title>
+    <desc lang="en">Digital animation demonstration.</desc>
+    <category lang="en">Animation</category>
+  </programme>
+
+</tv>
