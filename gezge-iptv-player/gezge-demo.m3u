@@ -1,48 +1,57 @@
 #EXTM3U x-tvg-url="https://gezge-studio.github.io/gezge-iptv-player/gezge-demo-epg.xml"
-
-#EXTINF:-1 tvg-id="demo.animation" tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.jpg" group-title="Demo TV",Animation HD
-https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
-
-#EXTINF:-1 tvg-id="demo.fantasy" tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/sintel.jpg" group-title="Demo TV",Fantasy HD
-https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
-
-#EXTINF:-1 tvg-id="demo.scifi" tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/tears_of_steel.png" group-title="Demo TV",Science Fiction Demo
-https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/tears_of_steel.mp4
-
-#EXTINF:-1 tvg-id="demo.art" tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/elephants_dream.jpg" group-title="Demo TV",Digital Art Demo
-https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/elephants_dream.mp4
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.jpg" group-title="Movies" year="2008" genre="Animation, Comedy" duration="596" description="A gentle rabbit confronts three mischievous woodland animals.",Big Buck Bunny (2008)
+#EXTINF:-1 tvg-id="gz.demo.01" tvg-name="GZ Horizon HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-01.png" group-title="News" type="live",GZ Horizon HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=01
+#EXTINF:-1 tvg-id="gz.demo.02" tvg-name="GZ Vista HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-02.png" group-title="News" type="live",GZ Vista HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=02
+#EXTINF:-1 tvg-id="gz.demo.03" tvg-name="GZ Spark HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-03.png" group-title="Entertainment" type="live",GZ Spark HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=03
+#EXTINF:-1 tvg-id="gz.demo.04" tvg-name="GZ Family HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-04.png" group-title="Entertainment" type="live",GZ Family HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=04
+#EXTINF:-1 tvg-id="gz.demo.05" tvg-name="GZ Cinema HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-05.png" group-title="Cinema" type="live",GZ Cinema HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=05
+#EXTINF:-1 tvg-id="gz.demo.06" tvg-name="GZ Adventure HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-06.png" group-title="Cinema" type="live",GZ Adventure HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=06
+#EXTINF:-1 tvg-id="gz.demo.07" tvg-name="GZ Planet HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-07.png" group-title="Kids" type="live",GZ Planet HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=07
+#EXTINF:-1 tvg-id="gz.demo.08" tvg-name="GZ Galaxy HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-08.png" group-title="Kids" type="live",GZ Galaxy HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=08
+#EXTINF:-1 tvg-id="gz.demo.09" tvg-name="GZ Arena HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-09.png" group-title="Sports" type="live",GZ Arena HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=09
+#EXTINF:-1 tvg-id="gz.demo.10" tvg-name="GZ Motion HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-10.png" group-title="Sports" type="live",GZ Motion HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=10
+#EXTINF:-1 tvg-id="gz.demo.11" tvg-name="GZ Earth HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-11.png" group-title="Nature" type="live",GZ Earth HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=11
+#EXTINF:-1 tvg-id="gz.demo.12" tvg-name="GZ Ocean HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-12.png" group-title="Nature" type="live",GZ Ocean HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=12
+#EXTINF:-1 tvg-id="gz.demo.13" tvg-name="GZ Compass HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-13.png" group-title="Travel" type="live",GZ Compass HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=13
+#EXTINF:-1 tvg-id="gz.demo.14" tvg-name="GZ Journey HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-14.png" group-title="Travel" type="live",GZ Journey HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=14
+#EXTINF:-1 tvg-id="gz.demo.15" tvg-name="GZ Pulse HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-15.png" group-title="Music" type="live",GZ Pulse HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=15
+#EXTINF:-1 tvg-id="gz.demo.16" tvg-name="GZ Rhythm HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-16.png" group-title="Music" type="live",GZ Rhythm HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=16
+#EXTINF:-1 tvg-id="gz.demo.17" tvg-name="GZ Science HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-17.png" group-title="Science" type="live",GZ Science HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=17
+#EXTINF:-1 tvg-id="gz.demo.18" tvg-name="GZ Future HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-18.png" group-title="Science" type="live",GZ Future HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=18
+#EXTINF:-1 tvg-id="gz.demo.19" tvg-name="GZ Culture HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-19.png" group-title="Culture" type="live",GZ Culture HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=19
+#EXTINF:-1 tvg-id="gz.demo.20" tvg-name="GZ Relax HD" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/logos/gz-20.png" group-title="Nature" type="live",GZ Relax HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?gz_demo=20
+#EXTINF:-1 group-title="Movies" type="movie" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/artwork/big_buck_bunny-poster.jpg" backdrop="https://gezge-studio.github.io/gezge-iptv-player/artwork/big_buck_bunny-backdrop.jpg" year="2008" genre="Animation" duration="10 min" director="Sacha Goedegebure" description="A gentle rabbit stands up to three mischievous forest animals. Open movie by Blender Foundation / CC BY 3.0.",Big Buck Bunny (2008)
 https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.mp4
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/sintel.jpg" group-title="Movies" year="2010" genre="Animation, Fantasy" duration="888" description="A young traveler embarks on a dangerous journey to find a missing dragon.",Sintel (2010)
+#EXTINF:-1 group-title="Movies" type="movie" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/artwork/sintel-poster.jpg" backdrop="https://gezge-studio.github.io/gezge-iptv-player/artwork/sintel-backdrop.jpg" year="2010" genre="Fantasy" duration="15 min" director="Colin Levy" description="A young traveler searches for a lost dragon. Open movie by Blender Foundation / CC BY 3.0.",Sintel (2010)
 https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/sintel.mp4
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/tears_of_steel.png" group-title="Movies" year="2012" genre="Science Fiction" duration="734" description="Scientists and warriors unite to confront a robotic threat.",Tears of Steel (2012)
+#EXTINF:-1 group-title="Movies" type="movie" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/artwork/tears_of_steel-poster.jpg" backdrop="https://gezge-studio.github.io/gezge-iptv-player/artwork/tears_of_steel-backdrop.jpg" year="2012" genre="Science Fiction" duration="12 min" director="Ian Hubert" description="A team confronts a robotic threat in a futuristic Amsterdam. Open movie by Blender Foundation / CC BY 3.0.",Tears of Steel (2012)
 https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/tears_of_steel.mp4
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/elephants_dream.jpg" group-title="Movies" year="2006" genre="Animation, Fantasy" duration="653" description="Two characters explore a mysterious mechanical world.",Elephants Dream (2006)
+#EXTINF:-1 group-title="Movies" type="movie" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/artwork/elephants_dream-poster.jpg" backdrop="https://gezge-studio.github.io/gezge-iptv-player/artwork/elephants_dream-backdrop.jpg" year="2006" genre="Animation" duration="11 min" director="Bassam Kurdali" description="Two characters explore a surreal mechanical world. Open movie by Blender Foundation / CC BY 2.5.",Elephants Dream (2006)
 https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/elephants_dream.mp4
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/elephants_dream.jpg" group-title="Series",Open Movie Collection S01E01 - Elephants Dream
-https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/elephants_dream.mp4
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.jpg" group-title="Series",Open Movie Collection S01E02 - Big Buck Bunny
-https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.mp4
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/sintel.jpg" group-title="Series",Open Movie Collection S02E01 - Sintel
-https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/sintel.mp4
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/tears_of_steel.png" group-title="Series",Open Movie Collection S02E02 - Tears of Steel
-https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/tears_of_steel.mp4
-
-# Credits and licenses:
-# Big Buck Bunny (2008) - Blender Foundation - CC BY 3.0
-# Sintel (2010) - Blender Foundation - CC BY 3.0
-# Tears of Steel (2012) - Blender Foundation - CC BY 3.0
-# Elephants Dream (2006) - Orange Open Movie Team - CC BY 2.5
-# https://studio.blender.org/films/
-# https://creativecommons.org/licenses/by/3.0/
-# https://creativecommons.org/licenses/by/2.5/
-# Open Movie Collection is a demonstration grouping of independent films.
-# Demo TV entries are sample streams, not actual live television services.
+#EXTINF:-1 group-title="Series" type="series" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/artwork/big_buck_bunny-poster.jpg" backdrop="https://gezge-studio.github.io/gezge-iptv-player/artwork/big_buck_bunny-backdrop.jpg" description="A gentle rabbit stands up to three mischievous forest animals. Independent open film in a demonstration collection.",Open Movie Collection S01E01 - Big Buck Bunny
+https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/big_buck_bunny.mp4?gz_collection=1
+#EXTINF:-1 group-title="Series" type="series" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/artwork/sintel-poster.jpg" backdrop="https://gezge-studio.github.io/gezge-iptv-player/artwork/sintel-backdrop.jpg" description="A young traveler searches for a lost dragon. Independent open film in a demonstration collection.",Open Movie Collection S01E02 - Sintel
+https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/sintel.mp4?gz_collection=2
+#EXTINF:-1 group-title="Series" type="series" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/artwork/tears_of_steel-poster.jpg" backdrop="https://gezge-studio.github.io/gezge-iptv-player/artwork/tears_of_steel-backdrop.jpg" description="A team confronts a robotic threat in a futuristic Amsterdam. Independent open film in a demonstration collection.",Open Movie Collection S02E01 - Tears of Steel
+https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/tears_of_steel.mp4?gz_collection=3
+#EXTINF:-1 group-title="Series" type="series" tvg-logo="https://gezge-studio.github.io/gezge-iptv-player/artwork/elephants_dream-poster.jpg" backdrop="https://gezge-studio.github.io/gezge-iptv-player/artwork/elephants_dream-backdrop.jpg" description="Two characters explore a surreal mechanical world. Independent open film in a demonstration collection.",Open Movie Collection S02E02 - Elephants Dream
+https://raw.githubusercontent.com/andreasbotsikas/DemoVideos/master/elephants_dream.mp4?gz_collection=4
