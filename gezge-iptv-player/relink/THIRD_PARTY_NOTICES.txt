@@ -1,0 +1,46 @@
+Gezge IPTV Player - Third-party notices
+Version 2.7.112 (versionCode 344)
+Developer: Gezge Studio - gezge.dev@gmail.com
+
+This application includes the third-party components summarized below.
+
+1. JLayer 1.0.1 (MPEG audio decoder, javazoom:jlayer)
+   Copyright (c) JavaZoom and contributors, including Tobias Bading, E.B. and Mat McGowan.
+   License: GNU Lesser General Public License, version 2.1 or later.
+   The unmodified library source is included as jlayer-1.0.1-sources.jar, together with
+   LGPL-2.1.txt and JLayer-NOTICE.txt.
+
+   Written offer (LGPL 2.1, section 6(c)): for at least three years from the first
+   distribution of version 2.7.112, Gezge Studio will, on written request to
+   gezge.dev@gmail.com, provide the materials described in LGPL 2.1 section 6(a):
+   the complete machine-readable source code of JLayer 1.0.1 as used in this
+   application, and the application in object form for relinking - the unminified
+   application classes, the unminified unsigned APK with its resources and manifest,
+   and relinking instructions - so that you can modify JLayer and relink it to produce
+   a modified application for your own use. The materials are provided at no more than
+   the cost of performing their distribution.
+
+   Relinking information: https://gezge-studio.github.io/gezge-iptv-player/relink/
+   You may modify JLayer for your own use and reverse engineer the application solely
+   to debug your modifications to JLayer.
+
+2. AndroidX, Jetpack Compose, Media3 1.11.1, Kotlin standard library and
+   kotlinx.coroutines
+   Copyright (c) The Android Open Source Project, Google LLC and JetBrains s.r.o.
+   License: Apache License 2.0. Full text: APACHE-2.0.txt.
+
+3. Google Play services (Google Cast) and Google Play Core (In-App Review,
+   In-App Updates)
+   Copyright (c) Google LLC.
+   These proprietary SDKs are used under the Google APIs Terms of Service, the
+   Android SDK License and the Play Core SDK Terms of Service. Their data
+   processing is described in Google's privacy policy.
+
+4. Other Apache-2.0 components: Guava, failureaccess, listenablefuture, jspecify,
+   j2objc-annotations and error-prone annotations (Google LLC).
+
+5. checker-qual (Checker Framework) - MIT License.
+
+The complete list of resolved components with versions and licenses is available in
+THIRD_PARTY_COMPONENTS.txt. Playlist and account data are not part of these components;
+see the privacy policy for how user data is handled.

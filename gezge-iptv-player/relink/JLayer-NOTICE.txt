@@ -1,0 +1,19 @@
+Gezge IPTV Player includes the unmodified JLayer 1.0.1 MPEG audio decoder.
+JLayer: Copyright JavaZoom and the contributors identified in its source files,
+including Tobias Bading, E.B. and Mat McGowan.
+Licensed under the GNU LGPL, version 2.1 or later (source headers allow version
+2 or later). The library is provided without warranty.
+
+The complete license is LGPL-2.1.txt in this directory.
+The corresponding original source is jlayer-1.0.1-sources.jar in this directory.
+Both are included in the APK assets/licenses directory (an APK is a ZIP file).
+Upstream Maven coordinates: javazoom:jlayer:1.0.1.
+Source: https://repo.maven.apache.org/maven2/javazoom/jlayer/1.0.1/
+
+The MP2 adapter and the application are separate from the unmodified library.
+Reverse engineering of the application for debugging modifications to this
+library is permitted. Relinking materials (unminified application object code,
+the unminified unsigned APK and instructions) are available under the written
+offer in THIRD_PARTY_NOTICES.txt; relinking information:
+https://gezge-studio.github.io/gezge-iptv-player/relink/
+Do not treat an APK alone as a complete release package.
