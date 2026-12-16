@@ -41,6 +41,6 @@ This application includes the third-party components summarized below.
 
 5. checker-qual (Checker Framework) - MIT License.
 
-The complete list of resolved components with versions and licenses is available in
-THIRD_PARTY_COMPONENTS.txt. Playlist and account data are not part of these components;
-see the privacy policy for how user data is handled.
+The complete list of resolved components with their Gradle-resolved versions and
+licenses is available in THIRD_PARTY_COMPONENTS.txt. Playlist and account data are not
+part of these components; see the privacy policy for how user data is handled.
